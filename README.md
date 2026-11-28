@@ -1,4 +1,4 @@
-# Sukhmani Kaur | Visual Designer
+# Kuldeep Kaur | Visual Designer
 
 Welcome to my creative space!
 
